@@ -1,0 +1,6 @@
+{
+  "name": "Mesa & Ofício",
+  "description": "Caderno editorial de gastronomia contemporânea: ensaios culinários, atlas de técnicas com calculadora de proporções e guia de ingredientes sazonais.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
